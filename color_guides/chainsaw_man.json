@@ -1,0 +1,61 @@
+{
+  "series": "Chainsaw Man",
+  "author": "Tatsuki Fujimoto",
+  "general_palette": "Gritty urban tones with high contrast. Dark shadows, muted backgrounds, vivid blood reds. Nighttime scenes lean blue-grey; daytime scenes use warm amber light.",
+  "characters": {
+    "Denji": {
+      "hair": "Messy, dirty blonde / sandy yellow",
+      "eyes": "Orange-amber",
+      "skin": "Light, slightly tanned",
+      "outfit": "School uniform: white shirt, dark green/teal tie, dark pants. In chainsaw form: dark red-brown skin with chainsaw blades"
+    },
+    "Asa Mitaka": {
+      "hair": "Long, dark brown (nearly black) with subtle warm undertone",
+      "eyes": "Dark brown, ringed eyes (Yoru mode: yellow/gold spiral eyes)",
+      "skin": "Fair, pale",
+      "outfit": "School uniform: white shirt, red ribbon/bow tie, dark skirt"
+    },
+    "Yoru (War Devil)": {
+      "hair": "Same as Asa but with lighter streaks when in control",
+      "eyes": "Yellow/gold with spiral pattern",
+      "skin": "Same as Asa",
+      "outfit": "Same school uniform as Asa"
+    },
+    "Power": {
+      "hair": "Long, strawberry blonde / pinkish-red with horn nubs",
+      "eyes": "Yellow/amber with cross-shaped pupils",
+      "skin": "Very pale, almost white",
+      "outfit": "Casual clothes, often a white top"
+    },
+    "Aki Hayakawa": {
+      "hair": "Dark blue-black, tied in a top knot",
+      "eyes": "Dark blue",
+      "skin": "Fair",
+      "outfit": "Black suit, white shirt, black tie (Public Safety uniform)"
+    },
+    "Makima": {
+      "hair": "Copper-red / auburn, braided",
+      "eyes": "Yellow with red spiral rings",
+      "skin": "Fair",
+      "outfit": "Black suit, white shirt (Public Safety uniform)"
+    },
+    "Pochita": {
+      "hair": "N/A",
+      "eyes": "Small dot eyes",
+      "skin": "Orange-red body, chainsaw pull-cord tail",
+      "outfit": "N/A (small dog-like devil)"
+    },
+    "Nayuta": {
+      "hair": "Long, dark black",
+      "eyes": "Yellow with rings (similar to Makima)",
+      "skin": "Fair, pale",
+      "outfit": "Casual children's clothes"
+    },
+    "Fumiko Mifune": {
+      "hair": "Short, dark brown",
+      "eyes": "Dark",
+      "skin": "Fair",
+      "outfit": "Public Safety black suit"
+    }
+  }
+}

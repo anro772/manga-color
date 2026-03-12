@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Generated output
+output/
+
+# Tests
+tests/
+
+# Temp files
+.tmp-tests/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.claude/
+
+# Input manga
+input/
